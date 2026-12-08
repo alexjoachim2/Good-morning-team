@@ -1,31 +1,71 @@
 {
-  "updated_at": "2026-12-01T04:44:36.665078+00:00",
+  "updated_at": "2026-12-08T03:34:20.182668+00:00",
   "source_count": 5,
   "source_status": "partial",
   "articles": [
     {
-      "title": "studio Mc+G uncovers the forgotten architecture of miami beach’s iconic delano hotel",
-      "summary": "the delano's restoration reveals a history of celestial interiors, sculptural columns, and a mezzanine bridge dating back to 1947. The post studio Mc+G uncovers the forgotten architecture of miami beach’s iconic delano hotel appeared first on designboom | architecture & design ma",
-      "url": "https://www.designboom.com/architecture/studio-mcg-uncovers-the-forgotten-architecture-of-miami-beachs-iconic-delano-hotel/",
+      "title": "The Cost of Keeping: Adaptive Reuse and the Limits of Refurbishing a Building",
+      "summary": "Architectural ambition is often associated with new programmes, complex systems and material innovation. Some significant design decisions concern what can be retained, repaired or reused . An existing structure may already provide much of the space and infrastructure a new progr",
+      "url": "https://www.archdaily.com/1189000/the-cost-of-keeping-adaptive-reuse-and-the-limits-of-refurbishing-a-building",
+      "source": "ArchDaily",
+      "category": "Architecture",
+      "published": "2026-12-07T07:30:00+00:00"
+    },
+    {
+      "title": "Macchina Hybrid Gallery Café / Studio Ruei",
+      "summary": "Designed by Yuisze Wong of Studio Ruei, Macchina reimagines how automotive culture can be experienced in everyday life. Conceived as a gallery where engineering, design and hospitality converge, the space presents automobiles as cultural artefacts, inviting visitors to appreciate",
+      "url": "https://www.archdaily.com/1189688/macchina-hybrid-gallery-cafe-studio-ruei",
+      "source": "ArchDaily",
+      "category": "Architecture",
+      "published": "2026-12-07T00:00:00+00:00"
+    },
+    {
+      "title": "Herzog & de Meuron unveils design for Alpine hotel with chalet-inspired wings",
+      "summary": "Architecture studio Herzog & de Meuron has revealed plans to add two wood-clad wings to a 1910s building, which will form the Grand Hotel Sonnenhof in the Swiss Alps. The post Herzog & de Meuron unveils design for Alpine hotel with chalet-inspired wings appeared first on Dezeen .",
+      "url": "https://www.dezeen.com/2026/12/02/grand-hotel-sonnenhof-herzog-de-meuron-swiss-alps/",
+      "source": "Dezeen",
+      "category": "Architecture",
+      "published": "2026-12-02T11:00:00+00:00"
+    },
+    {
+      "title": "ArchDaily Student Project Awards 2027: Meet the Jury",
+      "summary": "The ArchDaily Student Project Awards recognize students who expand the definition of architecture, work across disciplines, and engage with the urgent challenges of our time. For its second edition, presented in partnership with Dropcity , a center for architecture and design in ",
+      "url": "https://www.archdaily.com/1189250/archdaily-student-project-awards-2027-meet-the-jury",
+      "source": "ArchDaily",
+      "category": "Architecture",
+      "published": "2026-12-07T08:00:00+00:00"
+    },
+    {
+      "title": "grotto baths brings brazilian modernism and austrian bathing rituals to miami’s wynwood",
+      "summary": "historic bathhouse architecture is reinterpreted through geometric tilework, sculptural arches, and a miami-inspired color palette. The post grotto baths brings brazilian modernism and austrian bathing rituals to miami’s wynwood appeared first on designboom | architecture & desig",
+      "url": "https://www.designboom.com/architecture/grotto-baths-brazilian-modernism-miami-wynwood-bathhouse/",
       "source": "designboom",
       "category": "Design",
-      "published": "2026-11-30T14:07:18+00:00"
+      "published": "2026-12-05T01:04:48+00:00"
     },
     {
-      "title": "Shu Brocade Culture Museum / ARCHSTUDIO",
-      "summary": "Chengdu, historically known as the \"City of Brocade,\" has a rich heritage of Shu brocade weaving, deeply rooted in the city's cultural identity. To preserve and carry forward this nationally recognised intangible cultural heritage, the Sichuan Provincial Department of Culture and",
-      "url": "https://www.archdaily.com/1188820/shu-brocade-culture-museum-archstudio",
-      "source": "ArchDaily",
-      "category": "Architecture",
-      "published": "2026-11-30T00:00:00+00:00"
+      "title": "symmetrical plan and doubled perimeter walls carve casa do cordeiro in brazil",
+      "summary": "an axial alignment establishes a precise visual perspective toward the lagoon, fixing a single, unavoidable view. The post symmetrical plan and doubled perimeter walls carve casa do cordeiro in brazil appeared first on designboom | architecture & design magazine .",
+      "url": "https://www.designboom.com/architecture/symmetrical-plan-doubled-perimeter-walls-casa-do-cordeiro-brazil-matteo-arnone/",
+      "source": "designboom",
+      "category": "Design",
+      "published": "2026-12-07T19:10:35+00:00"
     },
     {
-      "title": "Halabja Commercial Building / Zêd Architects",
-      "summary": "Historical Context & Urban Psyche – Halabja, geographically positioned along the volatile border between Iraq and Iran, has endured decades of geopolitical conflict, culminating in the chemical bombardment of 1988. In the aftermath, rapid and emergency-driven reconstruction resha",
-      "url": "https://www.archdaily.com/1189366/halabja-commercial-building-zed-architects",
-      "source": "ArchDaily",
+      "title": "notre-dame’s new stained-glass windows bring contemporary twist to the gothic cathedral",
+      "summary": "six vivid interpretations of pentecost bring together contemporary painting and the centuries-old craftsmanship of atelier simon-marq. The post notre-dame’s new stained-glass windows bring contemporary twist to the gothic cathedral appeared first on designboom | architecture & de",
+      "url": "https://www.designboom.com/art/claire-tabouret-notre-dame-new-stained-glass-windows-paris/",
+      "source": "designboom",
+      "category": "Design",
+      "published": "2026-12-07T16:19:08+00:00"
+    },
+    {
+      "title": "BIG designs church for Rome where the cross is \"more than just a symbol\"",
+      "summary": "Danish architecture studio BIG has revealed visuals of its first-ever place of worship, the Sant’Anselmo Church and Parish Center, which will be built in Rome, Italy. The post BIG designs church for Rome where the cross is \"more than just a symbol\" appeared first on Dezeen .",
+      "url": "https://www.dezeen.com/2026/12/07/big-santanselmo-church-paris-center/",
+      "source": "Dezeen",
       "category": "Architecture",
-      "published": "2026-11-29T17:00:00+00:00"
+      "published": "2026-12-07T11:00:00+00:00"
     },
     {
       "title": "Foomann Architects designs timber-clad Melbourne home to resemble an \"urban barn\"",
@@ -34,46 +74,6 @@
       "source": "Dezeen",
       "category": "Architecture",
       "published": "2026-11-30T11:30:00+00:00"
-    },
-    {
-      "title": "London Museum brings \"back a bit of London's heritage\" with Smithfield Market opening",
-      "summary": "Architecture studios Stanton Williams, Asif Khan and Julian Harrap Architects have completed their long-awaited transformation of a Victorian market hall for the London Museum. The post London Museum brings \"back a bit of London's heritage\" with Smithfield Market opening appeared",
-      "url": "https://www.dezeen.com/2026/11/24/london-museum-stanton-williams-asif-khan-julian-harrap-architects/",
-      "source": "Dezeen",
-      "category": "Architecture",
-      "published": "2026-11-24T09:54:18+00:00"
-    },
-    {
-      "title": "nari ward talks ‘relationship to history’ and sculpture in public art abu dhabi biennial",
-      "summary": "referencing the region's classic dhow, ward’s new public artwork responds to the maritime history of abu dhabi’s historic port. The post nari ward talks ‘relationship to history’ and sculpture in public art abu dhabi biennial appeared first on designboom | architecture & design m",
-      "url": "https://www.designboom.com/art/nari-ward-talks-relationship-to-history-and-sculpture-in-public-art-abu-dhabi-biennial/",
-      "source": "designboom",
-      "category": "Design",
-      "published": "2026-11-28T15:15:57+00:00"
-    },
-    {
-      "title": "Kanal - Centre Pompidou / Atelier Kanal",
-      "summary": "A THIRD PLACE - The former Citroën garage, built in 1933-34 and composed of an iconic showroom with a large factory space behind it, has been transformed into Kanal: a generous public interior dedicated to cultural production, bringing together visual arts and architecture, dance",
-      "url": "https://www.archdaily.com/1189390/kanal-centre-pompidou-atelier-kanal",
-      "source": "ArchDaily",
-      "category": "Architecture",
-      "published": "2026-11-30T06:00:00+00:00"
-    },
-    {
-      "title": "\"We wanted to avoid the idea of tropical modernism\" says curator of Geoffrey Bawa exhibition at Vitra Design Museum",
-      "summary": "As the Vitra Design Museum hosts Geoffrey Bawa: Architecture for the Senses, the first major retrospective of the Sri Lankan architect in over 20 years, co-curator Johan Deurell explains why the 'tropical modernist' label has confused Bawa's legacy. The post \"We wanted to avoid t",
-      "url": "https://www.dezeen.com/2026/11/27/geoffrey-bawa-exhibition-vitra-design-museum/",
-      "source": "Dezeen",
-      "category": "Architecture",
-      "published": "2026-11-27T06:00:00+00:00"
-    },
-    {
-      "title": "cattelan in a locomotive factory: how former factories have been transformed by culture",
-      "summary": "artists and architects reshape vast industrial interiors into exhibition spaces, giving former factories and infrastructure a new public life. The post cattelan in a locomotive factory: how former factories have been transformed by culture appeared first on designboom | architect",
-      "url": "https://www.designboom.com/architecture/cattelan-in-a-locomotive-factory-how-former-factories-have-been-transformed-by-culture/",
-      "source": "designboom",
-      "category": "Design",
-      "published": "2026-11-29T15:15:16+00:00"
     }
   ]
 }
